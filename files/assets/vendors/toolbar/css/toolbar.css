@@ -1,0 +1,61 @@
+/* Demo style-switcher widget (index2-one-page.html only) */
+.style-switcher {
+  position: fixed;
+  top: 40%;
+  right: -180px;
+  width: 180px;
+  background: #fff;
+  z-index: 9999;
+  transition: right 0.35s ease;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  padding: 15px;
+}
+
+.style-switcher.open {
+  right: 0;
+}
+
+.style-switcher #switcher-toggler {
+  position: absolute;
+  top: 0;
+  left: -45px;
+  width: 45px;
+  height: 45px;
+  line-height: 45px;
+  text-align: center;
+  background: #1d3a70;
+  color: #fff;
+  display: block;
+  border-radius: 4px 0 0 4px;
+}
+
+.style-switcher h3 {
+  font-size: 15px;
+  margin: 0 0 10px;
+  color: #101828;
+}
+
+.style-switcher .layout-feature {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.style-switcher .layout-feature a,
+.style-switcher .layout-feature button {
+  display: block;
+  padding: 6px 10px;
+  border: 1px solid #e3e1dc;
+  background: #f7f7f5;
+  color: #101828;
+  font-size: 13px;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.style-switcher .layout-feature a:hover,
+.style-switcher .layout-feature button:hover {
+  background: #1d3a70;
+  color: #fff;
+}
